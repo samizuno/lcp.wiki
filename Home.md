@@ -7,6 +7,3 @@
 ### 2. Usages 
 
 ### 3. Lisence
-
-
-BSDライセンスに従います。
