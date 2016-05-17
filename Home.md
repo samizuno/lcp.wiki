@@ -1,0 +1,3 @@
+Literature Curation Pipeline
+
+本ソフトウェアはBiomedical literatureから遺伝子名や表現型などのbiological termsとその間の関係性を取得するためのパイプラインです。
