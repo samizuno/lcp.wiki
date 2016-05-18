@@ -2,8 +2,8 @@
 
 Literature Curation Pipeline is a web-based interface to extract biological terms and these relations from biomedical literatures.
 
-### 1. Installation
+### 1. [Installation](../Installation)
 
-### 2. Usages 
+### 2. [Usages](../Usages) 
 
-### 3. Lisence
+### 3. [Lisence](../Lisence)
