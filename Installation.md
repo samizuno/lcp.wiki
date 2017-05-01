@@ -3,16 +3,11 @@
 ## Installation
 
 1. Install softwares below before install Literature Curation Pipeline.
+ > Apache(https://httpd.apache.org/)
 
  > Django (https://www.djangoproject.com/)
 
  > mod_wsgi (https://pypi.python.org/pypi/mod_wsgi)
-
- > PostgreSQL(http://www.postgresql.org/)
-
- > Apache(https://httpd.apache.org/)
-
- > Psycopg2(https://pypi.python.org/pypi/psycopg2)
 
  > geniatagger(https://pypi.python.org/pypi/geniatagger-python/0.1)
 
