@@ -6,6 +6,8 @@
 
  > Django (https://www.djangoproject.com/)
 
+ > mod_wsgi (https://pypi.python.org/pypi/mod_wsgi)
+
  > PostgreSQL(http://www.postgresql.org/)
 
  > Apache(https://httpd.apache.org/)
