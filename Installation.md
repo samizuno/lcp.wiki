@@ -5,10 +5,13 @@
 1. Install softwares below before install Literature Curation Pipeline.
  > Java (via yum)
 
+あとでかえておく
  > Apache(https://httpd.apache.org/)
 
+version 2.0で動作確認済み
  > Django (https://www.djangoproject.com/)
 
+あとでかえておく
  > mod_wsgi (https://pypi.python.org/pypi/mod_wsgi)
 
  > geniatagger(https://pypi.python.org/pypi/geniatagger-python/0.1)
