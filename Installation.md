@@ -22,7 +22,7 @@ version 2.0で動作確認済み
  > Tmvar(http://www.ncbi.nlm.nih.gov/CBBresearch/Lu/Demo/tmTools/#tmVar)
 
  > Turku Event Extraction System(TEES)(http://jbjorne.github.io/TEES/)
-
+(run configure.py)
 2. After installation of softwares, move templates (lcp/templates) to your django templates folder.
 
 3. Overwrite view.py, admin.py, forms.py, urls.py, models.py to your files of django folders.
