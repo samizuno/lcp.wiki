@@ -3,6 +3,9 @@
 ## Installation
 
 1. Install softwares below before install Literature Curation Pipeline.
+
+ > Python 3.x (https://www.python.org)
+
  > Java (via yum)
 
 あとでかえておく
