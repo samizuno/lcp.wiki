@@ -3,6 +3,8 @@
 ## Installation
 
 1. Install softwares below before install Literature Curation Pipeline.
+ > Java (via yum)
+
  > Apache(https://httpd.apache.org/)
 
  > Django (https://www.djangoproject.com/)
