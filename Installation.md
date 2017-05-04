@@ -25,7 +25,7 @@ version 2.0で動作確認済み
 
  > Turku Event Extraction System(TEES)(http://jbjorne.github.io/TEES/)
 (run configure.py)
-BANNER.pyの256行目の
+TEES-master/Tools/BANNER.pyの256行目の
     exitCode = subprocess.call(args)
 を
     exitCode = subprocess.call(args, shell=True)
