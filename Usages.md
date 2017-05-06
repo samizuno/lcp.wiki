@@ -12,12 +12,16 @@ Login admin site as super user and create user.
 
 ![login](https://github.com/samizuno/lcp/wiki/image/login.png "login")
 
-1-3. After authification, screen transition to index. 
+After authification, screen transition to index. 
 
 ![index](https://github.com/samizuno/lcp/wiki/image/index.png "index")
 
-1-4. Literature Curation Pipelineを使う前に、"Functions for Administrater"の"1. Upload environmental factor dictionary"からenvironmental factor dictionaryをデータベースに格納する。"Environmental factor list"から、"environmental_factor_list.csv"を、"Environmental factor normalized list"から、"environmental_factor_normalized_list.csv"をアップロードする。"2. Upload master"から、"Master.csv"
+1-3. Upload environmental factor dictionary to your database via "1. Upload environmental factor dictionary" function. 
 
+"environmental_factor_list.csv" : "Environmental factor list" page. 
+"environmental_factor_normalized_list.csv" : "Environmental factor normalized list" page.
+
+1-4. Upload master file ("Master.csv") to your database via "Upload Master" function
 
 ### 2. Functions of Literature Curation Pipeline
 
@@ -25,15 +29,17 @@ Login admin site as super user and create user.
 
 ![createp](https://github.com/samizuno/lcp/wiki/image/create_p.png "create project")
 
-2-2. Projectを作成したあとは、"2.upload PDF files"で、PDFファイルをアップロードする。PMID is also required. 
+2-2. Upload pdf formatted full-text literatures via "2.upload PDF files". 
 
 ![upload](https://github.com/samizuno/lcp/wiki/image/upload.png "upload PDFs")
 
-2-3. "3.preprocess"でtext extraction from PDFsをreseavationすることができる。researvationされたjobは、cronで設定した間隔で、"preprocess.py"により順次実行される。抽出されたfull-textは、ページごとにデータベースに保存される。
+2-3. We can reserve job to extract full-text from PDFs in the "3.preprocess" function. The reserved job will be performed in sequential order by "preprocess.py". The extracted full-text will be stored in your database as splited by each sections. 
 
-2-4. "4.tagging genetic factors"で、environmental factor以外のentitiesをliteratureからextractするためのjobをresearvationすることができる。researvationされたjobは、cronで設定した間隔で、"genetic_tagging_core.py"により順次実行される。抽出されたentitiesは、データベースに保存される。
+2-4. In the "4.tagging genetic factors", we can also reserve job to extract entities without environmental factors from literature. The reserved job will be performed in sequential order by "genetic_tagging_core.py". The extracted entities will be stored in database. 
 
-2-5. "5.tagging environmental factors"で、environmental factorを抽出する。environmental factorは押した瞬間に後ろで行われる。ある程度時間のかかるプロセスなので、サーバーのレスポンスタイムを10分くらいに設定しておいたほうが無難。
+2-5. "5.tagging environmental factors"で、environmental factorを抽出する。environmental factorは押した瞬間に後ろで行われる。
+
+> Notice : ある程度時間のかかるプロセスなので、サーバーのレスポンスタイムを10分くらいに設定しておいたほうが無難。
 
 2-6. "6.curation"で、NLP pipelineにより抽出されたentities and their relationsのmanual curationを行うことができる。
 
