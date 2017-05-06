@@ -58,3 +58,10 @@ Page tableにて、ページを選択できるし、"Next Page", "Previous Page"
 "Cutation of the relations between curated factors"の機能は、他の二つとは少し異なっており、ページ下部の
 
 "Remeve factors from all relations"では、関係性を抽出するための使用するentityを削除することができる。"Add relation class"では、二つの因子の関係性を追加することができる（e.g., associatedなど). "Extract relationships"では、"Relation proparty"を選択し、”Direction of relationships”を選択し、"Add to relationships"を"Add relation"に設定した関係性が抽出される。抽出された関係性は、"Alredy extracted relationships"に追加される。ここで抽出された関係は、"management progress of projects"画面の"Fetch relations"でcsv形式でダウンロードすることができる。
+
+11. "Curate added environmental factors"では、section 10のCuration of tagged environmental factorsで、手動で抽出したenvironmental factorをenvironmental factor dictionaryに反映させることができる。
+
+![curate env 1](https://github.com/samizuno/lcp/wiki/image/curate_env_fact1.png "curate_env_fact1")
+
+また、environmental factor dictionaryの中身のエントリを削除することもできる。
+![curate env 2](https://github.com/samizuno/lcp/wiki/image/curate_env_fact2.png "curate_env_fact2")
