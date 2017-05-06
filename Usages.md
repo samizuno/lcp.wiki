@@ -7,4 +7,4 @@
 
 2. Literature Curation Pipelineのindexからログインを行う
 
-![login](image/login.png "login")
+![login](https://github.com/samizuno/lcp/wiki/image/login.png "login")
