@@ -39,13 +39,13 @@ After authification, screen transition to index will be occurred.
 
 2-5. Environmental factor is extracted via "5.tagging environmental factors" function. (なんて書いたらいいかわからないけど：environmental factor extractionは別のスクリプトではなく、lcp本体で行われる。）
 
-> Notice : This process takes ある程度時間のかかるプロセスなので、サーバーのレスポンスタイムを10分くらいに設定しておいたほうが無難。This process takes
+> Notice : Please set keepalive time of http server over 5 or 10 minutes because this process takes long time. 
 
-2-6. "6.curation"で、NLP pipelineにより抽出されたentities and their relationsのmanual curationを行うことができる。
+2-6. The manual curation of extracted entities by NLP pipeline and their relations will be performed in the "6.curation" interface. 
 
 ![curation](https://github.com/samizuno/lcp/wiki/image/curation.png "curation")
 
-curationページの上部には、選択した論文のページごとにrow-textに対して、entitiesが種類ごとに色付けされて表示される。画像のように、gene and protein nameは赤、genetic variationsは緑色で、Biological eventは黄緑色で、environmental factorはピンクでPhenotypeは、パープルで、複数の種類の因子にタグ付けされたentityは黄色で色付けされる。
+選択した論文のページごとにrow-textに対して、entitiesが種類ごとに色付けされて表示される in the upper side of interface. As 画像のように、gene and protein nameは赤、genetic variationsは緑色で、Biological eventは黄緑色で、environmental factorはピンクでPhenotypeは、パープルで、複数の種類の因子にタグ付けされたentityは黄色で色付けされる。
 
 ![curation1](https://github.com/samizuno/lcp/wiki/image/curation1.png "curation1")
 
