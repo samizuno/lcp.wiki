@@ -37,9 +37,9 @@ After authification, screen transition to index will be occurred.
 
 2-4. In the "4.tagging genetic factors", we can also reserve job to extract entities without environmental factors from literature. The reserved job will be performed in sequential order by "genetic_tagging_core.py". The extracted entities will be stored in database. 
 
-2-5. "5.tagging environmental factors"で、environmental factorを抽出する。environmental factorは押した瞬間に後ろで行われる。
+2-5. Environmental factor is extracted via "5.tagging environmental factors" function. (なんて書いたらいいかわからないけど：environmental factor extractionは別のスクリプトではなく、lcp本体で行われる。）
 
-> Notice : ある程度時間のかかるプロセスなので、サーバーのレスポンスタイムを10分くらいに設定しておいたほうが無難。
+> Notice : This process takes ある程度時間のかかるプロセスなので、サーバーのレスポンスタイムを10分くらいに設定しておいたほうが無難。This process takes
 
 2-6. "6.curation"で、NLP pipelineにより抽出されたentities and their relationsのmanual curationを行うことができる。
 
