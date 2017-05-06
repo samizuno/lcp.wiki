@@ -16,7 +16,7 @@ After authification, screen transition to index will be occurred.
 
 ![index](https://github.com/samizuno/lcp/wiki/image/index.png "index")
 
-1-3. Upload environmental factor dictionary to your database via "1. Upload environmental factor dictionary" function. 
+1-3. Upload environmental factor dictionary to your database via "1. Upload environmental factor dictionary" function as followings. 
 
 "environmental_factor_list.csv" : "Environmental factor list" page. 
 "environmental_factor_normalized_list.csv" : "Environmental factor normalized list" page.
