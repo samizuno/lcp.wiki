@@ -64,13 +64,15 @@ Push "Remove" if the correspondence are incorrect. Fix the correspondence in "Ad
 
 The functions of "Cutation of the relations between curated factors" are as followings; 
 
-"Remeve factors from all relations"では、関係性を抽出するための使用するentityを削除することができる。
-"Add relation class"では、二つの因子の関係性を追加することができる（e.g., associatedなど). 
-"Extract relationships"では、"Relation proparty"を選択し、”Direction of relationships”を選択し、"Add to relationships"を"Add relation"に設定した関係性が抽出される。抽出された関係性は、"Alredy extracted relationships"に追加される。ここで抽出された関係は、"management progress of projects"画面の"Fetch relations"でcsv形式でダウンロードすることができる。
+*Remove entities from list to be used in the candidate of relations in "Remeve factors from all relations". 
+*Add species of relations between two entities (e.g., associated) in "Add relation class". 
+*In the "Extract relationships", the relations selected "Relation property" and ”Direction of relationships” with  set "Add to relationships" as "Add relation" are extracted. 
 
-2-7. "Curate added environmental factors"では、section 10のCuration of tagged environmental factorsで、手動で抽出したenvironmental factorをenvironmental factor dictionaryに反映させることができる。
+The extracted relations are added in "Alredy extracted relationships" list. This list is downloaded as csv format in the "Fetch relations" function in the "management progress of projects" interface. 
+
+2-7. In the "Curate added environmental factors" interface, we can reflect manually extracted environmental factors in "Curation of tagged environmental factors" to environmental factor dictionary. 
 
 ![curate env 1](https://github.com/samizuno/lcp/wiki/image/curate_env_fact1.png "curate_env_fact1")
 
-また、environmental factor dictionaryの中身のエントリを削除することもできる。
+We can also delete the entities of environmental factor dictionary. 
 ![curate env 2](https://github.com/samizuno/lcp/wiki/image/curate_env_fact2.png "curate_env_fact2")
