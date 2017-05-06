@@ -1,35 +1,39 @@
 # Literature Curation Pipeline
 
 ## Usage
+1. Initiation
 
-1. Super userをmanage.pyから作成する。作成したSuper userでadminサイトにログインし、userを作成する。
+1-1. Super userをmanage.pyから作成する。作成したSuper userでadminサイトにログインし、userを作成する。
 > User Nameは数字 (0001など）しか利用できないようになっている
 
-2. Literature Curation Pipelineのindexからログインを行う
+1-2. Literature Curation Pipelineのindexからログインを行う
 
 ![login](https://github.com/samizuno/lcp/wiki/image/login.png "login")
 
-3. Login後、それぞれの機能を選択する画面に遷移する
+1-3. Login後、それぞれの機能を選択する画面に遷移する
 
 ![index](https://github.com/samizuno/lcp/wiki/image/index.png "index")
 
-4. Literature Curation Pipelineを使う前に、"Functions for Administrater"の"1. Upload environmental factor dictionary"からenvironmental factor dictionaryをデータベースに格納する。"Environmental factor list"から、"environmental_factor_list.csv"を、"Environmental factor normalized list"から、"environmental_factor_normalized_list.csv"をアップロードする。"2. Upload master"から、"Master.csv"
+1-4. Literature Curation Pipelineを使う前に、"Functions for Administrater"の"1. Upload environmental factor dictionary"からenvironmental factor dictionaryをデータベースに格納する。"Environmental factor list"から、"environmental_factor_list.csv"を、"Environmental factor normalized list"から、"environmental_factor_normalized_list.csv"をアップロードする。"2. Upload master"から、"Master.csv"
 
-5. First of all, create your project in "1.create projects".
+
+2. Functions of Literature Curation Pipeline
+
+2-1. First of all, create your project in "1.create projects".
 
 ![createp](https://github.com/samizuno/lcp/wiki/image/create_p.png "create project")
 
-6. Projectを作成したあとは、"2.upload PDF files"で、PDFファイルをアップロードする。PMID is also required. 
+2-2. Projectを作成したあとは、"2.upload PDF files"で、PDFファイルをアップロードする。PMID is also required. 
 
 ![upload](https://github.com/samizuno/lcp/wiki/image/upload.png "upload PDFs")
 
-7. "3.preprocess"でtext extraction from PDFsをreseavationすることができる。researvationされたjobは、cronで設定した間隔で、"preprocess.py"により順次実行される。抽出されたfull-textは、ページごとにデータベースに保存される。
+2-3. "3.preprocess"でtext extraction from PDFsをreseavationすることができる。researvationされたjobは、cronで設定した間隔で、"preprocess.py"により順次実行される。抽出されたfull-textは、ページごとにデータベースに保存される。
 
-8. "4.tagging genetic factors"で、environmental factor以外のentitiesをliteratureからextractするためのjobをresearvationすることができる。researvationされたjobは、cronで設定した間隔で、"genetic_tagging_core.py"により順次実行される。抽出されたentitiesは、データベースに保存される。
+2-4. "4.tagging genetic factors"で、environmental factor以外のentitiesをliteratureからextractするためのjobをresearvationすることができる。researvationされたjobは、cronで設定した間隔で、"genetic_tagging_core.py"により順次実行される。抽出されたentitiesは、データベースに保存される。
 
-9. "5.tagging environmental factors"で、environmental factorを抽出する。environmental factorは押した瞬間に後ろで行われる。ある程度時間のかかるプロセスなので、サーバーのレスポンスタイムを10分くらいに設定しておいたほうが無難。
+2-5. "5.tagging environmental factors"で、environmental factorを抽出する。environmental factorは押した瞬間に後ろで行われる。ある程度時間のかかるプロセスなので、サーバーのレスポンスタイムを10分くらいに設定しておいたほうが無難。
 
-10. "6.curation"で、NLP pipelineにより抽出されたentities and their relationsのmanual curationを行うことができる。
+2-6. "6.curation"で、NLP pipelineにより抽出されたentities and their relationsのmanual curationを行うことができる。
 
 ![curation](https://github.com/samizuno/lcp/wiki/image/curation.png "curation")
 
@@ -59,7 +63,7 @@ Page tableにて、ページを選択できるし、"Next Page", "Previous Page"
 
 "Remeve factors from all relations"では、関係性を抽出するための使用するentityを削除することができる。"Add relation class"では、二つの因子の関係性を追加することができる（e.g., associatedなど). "Extract relationships"では、"Relation proparty"を選択し、”Direction of relationships”を選択し、"Add to relationships"を"Add relation"に設定した関係性が抽出される。抽出された関係性は、"Alredy extracted relationships"に追加される。ここで抽出された関係は、"management progress of projects"画面の"Fetch relations"でcsv形式でダウンロードすることができる。
 
-11. "Curate added environmental factors"では、section 10のCuration of tagged environmental factorsで、手動で抽出したenvironmental factorをenvironmental factor dictionaryに反映させることができる。
+2-7. "Curate added environmental factors"では、section 10のCuration of tagged environmental factorsで、手動で抽出したenvironmental factorをenvironmental factor dictionaryに反映させることができる。
 
 ![curate env 1](https://github.com/samizuno/lcp/wiki/image/curate_env_fact1.png "curate_env_fact1")
 
