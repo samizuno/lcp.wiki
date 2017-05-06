@@ -21,8 +21,8 @@
 
 ![upload](https://github.com/samizuno/lcp/wiki/image/upload.png "upload PDFs")
 
-6. "3.preprocess"でtext extraction from PDFsをreseavationすることができる。researvationされたjobは、cronで設定した間隔で、"preprocess.py"により順次実行される。
+6. "3.preprocess"でtext extraction from PDFsをreseavationすることができる。researvationされたjobは、cronで設定した間隔で、"preprocess.py"により順次実行される。抽出されたfull-textは、ページごとにデータベースに保存される。
 
-7. "4.tagging genetic factors"で、environmental factor以外のentitiesをliteratureからextractするためのjobをresearvationすることができる。researvationされたjobは、cronで設定した間隔で、"genetic_tagging_core.py"により順次実行される。
+7. "4.tagging genetic factors"で、environmental factor以外のentitiesをliteratureからextractするためのjobをresearvationすることができる。researvationされたjobは、cronで設定した間隔で、"genetic_tagging_core.py"により順次実行される。抽出されたentitiesは、データベースに保存される。
 
 8. 
