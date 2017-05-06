@@ -3,14 +3,16 @@
 ## Usage
 ### 1. Initiation
 
-1-1. Super userをmanage.pyから作成する。作成したSuper userでadminサイトにログインし、userを作成する。
-> User Nameは数字 (0001など）しか利用できないようになっている
+1-1. Create super user via "manage.py" using following command : "python manage.py createsuperuser".
+Login admin site as super user and create user. 
 
-1-2. Literature Curation Pipelineのindexからログインを行う
+> Notice : User Names consist of numeric values (e.g., 0001) are allowed in literature curation pipeline. 
+
+1-2. Login Literature Curation Pipeline through login form. 
 
 ![login](https://github.com/samizuno/lcp/wiki/image/login.png "login")
 
-1-3. Login後、それぞれの機能を選択する画面に遷移する
+1-3. After authification, それぞれの機能を選択する画面に遷移する
 
 ![index](https://github.com/samizuno/lcp/wiki/image/index.png "index")
 
