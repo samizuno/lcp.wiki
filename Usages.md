@@ -7,4 +7,4 @@
 
 2. Literature Curation Pipelineのindexからログインを行う
 
-![login](https://www.dropbox.com/s/uxeygguljcdkmln/login.png?dl=0)
+![login](image/login.png "login")
