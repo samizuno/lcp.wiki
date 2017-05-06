@@ -45,7 +45,7 @@ After authification, screen transition to index will be occurred.
 
 ![curation](https://github.com/samizuno/lcp/wiki/image/curation.png "curation")
 
-選択した論文のページごとにrow-textに対して、entitiesが種類ごとに色付けされて表示される in the upper side of interface. As 画像のように、gene and protein nameは赤、genetic variationsは緑色で、Biological eventは黄緑色で、environmental factorはピンクでPhenotypeは、パープルで、複数の種類の因子にタグ付けされたentityは黄色で色付けされる。
+The entities recognized by NLP pipelines are shown as tagged in row-texts by colors in the upper side of interface. As this picture, gene and protein names are colored in red, genetic variations are in green, biological events are in yellowish green, environmental factors are in pink, phenotypes are in purple and entities tagged as multi-species are colored in yellow. 
 
 ![curation1](https://github.com/samizuno/lcp/wiki/image/curation1.png "curation1")
 
