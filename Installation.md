@@ -17,6 +17,8 @@
  * Django (https://www.djangoproject.com/)
  > We built Literature Curation Pipeline on Django version 2.0
 
+ * Cermine (https://github.com/CeON/CERMINE)
+
  * Tmvar(http://www.ncbi.nlm.nih.gov/CBBresearch/Lu/Demo/tmTools/#tmVar)
 
  * Turku Event Extraction System(TEES)(http://jbjorne.github.io/TEES/)
