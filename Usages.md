@@ -8,3 +8,7 @@
 2. Literature Curation Pipelineのindexからログインを行う
 
 ![login](https://github.com/samizuno/lcp/wiki/image/login.png "login")
+
+3. Login後、それぞれの機能を選択する画面に遷移する
+
+![login](https://github.com/samizuno/lcp/wiki/image/index.png "index")
