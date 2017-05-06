@@ -1,7 +1,7 @@
 # Literature Curation Pipeline
 
 ## Usage
-1. Initiation
+### 1. Initiation
 
 1-1. Super userをmanage.pyから作成する。作成したSuper userでadminサイトにログインし、userを作成する。
 > User Nameは数字 (0001など）しか利用できないようになっている
@@ -17,7 +17,7 @@
 1-4. Literature Curation Pipelineを使う前に、"Functions for Administrater"の"1. Upload environmental factor dictionary"からenvironmental factor dictionaryをデータベースに格納する。"Environmental factor list"から、"environmental_factor_list.csv"を、"Environmental factor normalized list"から、"environmental_factor_normalized_list.csv"をアップロードする。"2. Upload master"から、"Master.csv"
 
 
-2. Functions of Literature Curation Pipeline
+### 2. Functions of Literature Curation Pipeline
 
 2-1. First of all, create your project in "1.create projects".
 
