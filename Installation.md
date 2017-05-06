@@ -4,29 +4,28 @@
 
 1. Install softwares below before install Literature Curation Pipeline.
 
- > Ruby (via yum)
-
  > Python 3.x (https://www.python.org)
 
- > Java (via yum)
+ > Ruby (https://www.ruby-lang.org/en/)
 
-あとでかえておく
- > Apache(https://httpd.apache.org/)
+ > Java (https://www.java.com/)
 
-version 2.0で動作確認済み
+ > Nginx (https://nginx.org)
+
+ > uWSGI (https://pypi.python.org/pypi/uWSGI)
+
  > Django (https://www.djangoproject.com/)
-
-あとでかえておく
- > mod_wsgi (https://pypi.python.org/pypi/mod_wsgi)
-
- > geniatagger(https://pypi.python.org/pypi/geniatagger-python/0.1)
+* We built Literature Curation Pipeline on Django version 2.0
 
  > Tmvar(http://www.ncbi.nlm.nih.gov/CBBresearch/Lu/Demo/tmTools/#tmVar)
 
  > Turku Event Extraction System(TEES)(http://jbjorne.github.io/TEES/)
 (run configure.py)
 
- > numpy
+ > Numpy (http://www.numpy.org) 
+
+ > geniatagger(https://pypi.python.org/pypi/geniatagger-python/0.1)
+
 2. After installation of softwares, move templates (lcp/templates) to your django templates folder.
 
 3. Overwrite view.py, admin.py, forms.py, urls.py, models.py to your files of django folders.
