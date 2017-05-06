@@ -40,6 +40,7 @@ After authification, screen transition to index will be occurred.
 2-5. Environmental factor is extracted via "5.tagging environmental factors" function. (なんて書いたらいいかわからないけど：environmental factor extractionは別のスクリプトではなく、lcp本体で行われる。）
 
 > Notice : Please set keepalive time of http server over 5 or 10 minutes because this process takes long time. 
+> 現在のバージョンでは、環境因子とのヒットの閾値は100%のパーフェクトマッチになっている。
 
 2-6. The manual curation of extracted entities by NLP pipeline and their relations will be performed in the "6.curation" interface. 
 
