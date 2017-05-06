@@ -12,7 +12,7 @@ Login admin site as super user and create user.
 
 ![login](https://github.com/samizuno/lcp/wiki/image/login.png "login")
 
-1-3. After authification, それぞれの機能を選択する画面に遷移する
+1-3. After authification, screen transition to index. 
 
 ![index](https://github.com/samizuno/lcp/wiki/image/index.png "index")
 
