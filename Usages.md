@@ -47,6 +47,10 @@ After authification, screen transition to index will be occurred.
 
 The entities recognized by NLP pipelines are shown as tagged in row-texts by colors in the upper side of interface. As this picture, gene and protein names are colored in red, genetic variations are in green, biological events are in yellowish green, environmental factors are in pink, phenotypes are in purple and entities tagged as multi-species are colored in yellow. 
 
+We can choose the target of curation in this page. 
+
+In the "Curation of tagged genetic factors", we can perform curation of entities without environmental factors. Curation of environmental factors will be performed in "Curation of tagged environmental factors". In the "Cutation of the relations between curated factors", relations of two entities will be curated. 
+
 ![curation1](https://github.com/samizuno/lcp/wiki/image/curation1.png "curation1")
 
 Extracted entities and their species are listed in lower side of this page. Curators will be perform culation 上部のcolored row text as followings;　
@@ -56,13 +60,7 @@ Push "Remove" if the correspondence are incorrect. Fix the correspondence in "Ad
 
 ![add_entity](https://github.com/samizuno/lcp/wiki/image/add_entity.png "add_entity")
 
-We can choose the target of curation in the upper size of curation page. 
 
-The "Curation of tagged genetic factors|Curation of tagged environmental factors|Cutation of the relations between curated factors"では、curationを行うターゲットを選択することができる。
-
-"Curation of tagged genetic factors"では、environmental factor以外のentity、Curation of tagged environmental factorsでは、environmental factorに対するcurationを行うことができる。
-
-"Cutation of the relations between curated factors"では、2つのtermの間の関係をcurationすることができる。
 
 ![relation](https://github.com/samizuno/lcp/wiki/image/relation.png "relation")
 
