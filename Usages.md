@@ -12,7 +12,7 @@ Login admin site as super user and create user.
 
 ![login](https://github.com/samizuno/lcp/wiki/image/login.png "login")
 
-After authification, screen transition to index. 
+After authification, screen transition to index will be occurred. 
 
 ![index](https://github.com/samizuno/lcp/wiki/image/index.png "index")
 
