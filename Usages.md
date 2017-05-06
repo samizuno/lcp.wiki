@@ -53,20 +53,20 @@ In the "Curation of tagged genetic factors", we can perform curation of entities
 
 ![curation1](https://github.com/samizuno/lcp/wiki/image/curation1.png "curation1")
 
-Extracted entities and their species are listed in lower side of this page. Curators will be perform culation 上部のcolored row text as followings;　
+In the "Curation of tagged genetic factors" and "Curation of tagged environmental factors" page, extracted entities and their species are listed in lower side of this page. Curators will be perform curation using row text colored by species of recognized entities as followings;　
 
 Push "Conform" if the correspondence of extracted entities and their species are correct. 
 Push "Remove" if the correspondence are incorrect. Fix the correspondence in "Add tagged data" form (optional)
 
 ![add_entity](https://github.com/samizuno/lcp/wiki/image/add_entity.png "add_entity")
 
-
-
 ![relation](https://github.com/samizuno/lcp/wiki/image/relation.png "relation")
 
-"Cutation of the relations between curated factors"の機能は、他の二つとは少し異なっており、ページ下部の
+The functions of "Cutation of the relations between curated factors" are as followings; 
 
-"Remeve factors from all relations"では、関係性を抽出するための使用するentityを削除することができる。"Add relation class"では、二つの因子の関係性を追加することができる（e.g., associatedなど). "Extract relationships"では、"Relation proparty"を選択し、”Direction of relationships”を選択し、"Add to relationships"を"Add relation"に設定した関係性が抽出される。抽出された関係性は、"Alredy extracted relationships"に追加される。ここで抽出された関係は、"management progress of projects"画面の"Fetch relations"でcsv形式でダウンロードすることができる。
+"Remeve factors from all relations"では、関係性を抽出するための使用するentityを削除することができる。
+"Add relation class"では、二つの因子の関係性を追加することができる（e.g., associatedなど). 
+"Extract relationships"では、"Relation proparty"を選択し、”Direction of relationships”を選択し、"Add to relationships"を"Add relation"に設定した関係性が抽出される。抽出された関係性は、"Alredy extracted relationships"に追加される。ここで抽出された関係は、"management progress of projects"画面の"Fetch relations"でcsv形式でダウンロードすることができる。
 
 2-7. "Curate added environmental factors"では、section 10のCuration of tagged environmental factorsで、手動で抽出したenvironmental factorをenvironmental factor dictionaryに反映させることができる。
 
