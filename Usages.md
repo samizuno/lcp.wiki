@@ -18,7 +18,6 @@ After authification, screen transition to index will be occurred.
 
 1-3. Upload environmental factor dictionary to your database via "1. Upload environmental factor dictionary" function as followings. 
 
-"environmental_factor_list.csv" : "Environmental factor list" page. 
 "environmental_factor_normalized_list.csv" : "Environmental factor normalized list" page.
 
 1-4. Upload master file ("Master.csv") to your database via "Upload Master" function
@@ -37,10 +36,10 @@ After authification, screen transition to index will be occurred.
 
 2-4. In the "4.tagging genetic factors", we can also reserve job to extract entities without environmental factors from literature. The reserved job will be performed in sequential order by "genetic_tagging_core.py". The extracted entities will be stored in database. 
 
-2-5. Environmental factor is extracted via "5.tagging environmental factors" function. (なんて書いたらいいかわからないけど：environmental factor extractionは別のスクリプトではなく、lcp本体で行われる。）
+2-5. Environmental factor is extracted via "5.tagging environmental factors" function. (なんて書いたらいいかわからない
 
-> Notice : Please set keepalive time of http server over 5 or 10 minutes because this process takes long time. 
-> 現在のバージョンでは、環境因子とのヒットの閾値は100%のパーフェクトマッチになっている。
+We can reserve job to extract environmental factors from row full-text. The reserved job will be performed in sequential order by "env_factor_taggind_core.py". The extracted environmental factors will also be stored in the database.
+> Notice : 現在のバージョンでは、環境因子とのヒットの閾値は100%のパーフェクトマッチになっている。
 
 2-6. The manual curation of extracted entities by NLP pipeline and their relations will be performed in the "6.curation" interface. 
 
