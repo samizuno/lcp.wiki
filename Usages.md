@@ -49,17 +49,16 @@ The entities recognized by NLP pipelines are shown as tagged in row-texts by col
 
 ![curation1](https://github.com/samizuno/lcp/wiki/image/curation1.png "curation1")
 
-curationページの下部には、extracted entitiesとその種類がlistとなっている。curatorは、上部のcolored row textを参照しながら、extracted entitiesについて、種類が正しければ"Conform"、違っていれば"remove"し、手動で、ページ下部の"Add tagged data"にて、entityを追加する。
+Extracted entities and their species are listed in lower side of this page. Curators will be perform culation 上部のcolored row text as followings;　
+
+Push "Conform" if the correspondence of extracted entities and their species are correct. 
+Push "Remove" if the correspondence are incorrect. Fix the correspondence in "Add tagged data" form (optional)
 
 ![add_entity](https://github.com/samizuno/lcp/wiki/image/add_entity.png "add_entity")
 
-また、extracted entityが必要なければ、"remove"したまま何もしなくてよい。
+We can choose the target of curation in the upper size of curation page. 
 
-Page tableにて、ページを選択できるし、"Next Page", "Previous Page"を選択すると、次ページ、前ページに遷移できる。
-
-ページ上部の
-
-"Curation of tagged genetic factors|Curation of tagged environmental factors|Cutation of the relations between curated factors"では、curationを行うターゲットを選択することができる。
+The "Curation of tagged genetic factors|Curation of tagged environmental factors|Cutation of the relations between curated factors"では、curationを行うターゲットを選択することができる。
 
 "Curation of tagged genetic factors"では、environmental factor以外のentity、Curation of tagged environmental factorsでは、environmental factorに対するcurationを行うことができる。
 
