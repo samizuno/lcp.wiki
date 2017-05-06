@@ -11,4 +11,18 @@
 
 3. Login後、それぞれの機能を選択する画面に遷移する
 
-![login](https://github.com/samizuno/lcp/wiki/image/index.png "index")
+![index](https://github.com/samizuno/lcp/wiki/image/index.png "index")
+
+4. First of all, create your project in "1.create projects".
+
+![createp](https://github.com/samizuno/lcp/wiki/image/create_p.png "create project")
+
+5. Projectを作成したあとは、"2.upload PDF files"で、PDFファイルをアップロードする。PMID is also required. 
+
+![upload](https://github.com/samizuno/lcp/wiki/image/upload.png "upload PDFs")
+
+6. "3.preprocess"でtext extraction from PDFsをreseavationすることができる。researvationされたjobは、cronで設定した間隔で、"preprocess.py"により順次実行される。
+
+7. "4.tagging genetic factors"で、environmental factor以外のentitiesをliteratureからextractするためのjobをresearvationすることができる。researvationされたjobは、cronで設定した間隔で、"genetic_tagging_core.py"により順次実行される。
+
+8. 
