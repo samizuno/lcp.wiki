@@ -26,7 +26,7 @@
 
  * Numpy (http://www.numpy.org) 
 
- * geniatagger(https://pypi.python.org/pypi/geniatagger-python/0.1)
+ * geniatagger(https://github.com/d2207197/geniatagger-python)
 
 2. After installation of softwares, set core files of Literature Curation Pipeline (i.e., templates, view.py, admin.py, forms.py, urls.py, models.py, wsgi.py, preprocess.py, genetic_tagging_core.py and env_factor_normalizer.py) to your django folder.
 
