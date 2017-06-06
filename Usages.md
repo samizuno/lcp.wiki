@@ -62,7 +62,7 @@ Push "Remove" if the correspondence are incorrect. Fix the correspondence in "Ad
 
 ![relation](https://github.com/samizuno/lcp/wiki/image/relation.png "relation")
 
-On the interface of "Curation of the relations between curated factors", candidates of relationships for all combinations of entities which には、"Curation of tagged genetic factors"または"Curation of tagged environmental factors"のどちらかで"Confirm"ボタンが押されたentitiesのすべての組み合わせが表示される。
+On the interface of "Curation of the relations between curated factors", candidates of relationships for all combinations of entities which is "Confirmed" in the function of "Curation of tagged genetic factors" or "Curation of tagged environmental factors" is shown.
 
 The functions of "Cutation of the relations between curated factors" are as followings; 
 
