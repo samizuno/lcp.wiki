@@ -37,7 +37,7 @@ After authification, screen transition to index will be occurred.
 2-4. In the "4.tagging genetic factors", we can also reserve job to extract entities without environmental factors from literature. The reserved job will be performed in sequential order by "genetic_tagging_core.py". The extracted entities will be stored in database. 
 
 2-5. Environmental factor is extracted via "5.tagging environmental factors" function.We can reserve job to extract environmental factors from row full-text. The reserved job will be performed in sequential order by "env_factor_taggind_core.py". The extracted environmental factors will also be stored in the database.
-> Notice : 現在のバージョンでは、環境因子とのヒットの閾値は100%のパーフェクトマッチになっている。
+> Notice : Exact matching between terms within full-texts and entities in environmental factor dictionary is performed in "5.tagging environmental factors" function. 
 
 2-6. The manual curation of extracted entities by NLP pipeline and their relations will be performed in the "6.curation" interface. 
 
@@ -56,7 +56,7 @@ In the "Curation of tagged genetic factors" and "Curation of tagged environmenta
 Push "Conform" if the correspondence of extracted entities and their species are correct. 
 Push "Remove" if the correspondence are incorrect. Fix the correspondence in "Add tagged data" form (optional)
 
-> In the "Curation of tagged environmental factors", "Conform"と"Remove"はどっちかしか押せない。
+> In the "Curation of tagged environmental factors", either "Conform" and "Remove" button is available to a term. 
 
 ![add_entity](https://github.com/samizuno/lcp/wiki/image/add_entity.png "add_entity")
 
