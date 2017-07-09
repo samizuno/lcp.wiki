@@ -6,9 +6,9 @@
 1-1. Create super user via "manage.py" using following command : "python manage.py createsuperuser".
 Login admin site as super user and create user. 
 
-> Notice : User Names consist of numeric values (e.g., 0001) are allowed in literature curation pipeline. 
+> Notice : User Names consist of numeric values (e.g., 0001) are allowed in knowledge extraction and curation system. 
 
-1-2. Login Literature Curation Pipeline through login form. 
+1-2. Login knowledge extraction and curation system through login form. 
 
 ![login](https://github.com/samizuno/lcp/wiki/image/login.png "login")
 
@@ -22,7 +22,7 @@ After authification, screen transition to index will be occurred.
 
 1-4. Upload master file ("Master.csv") to your database via "Upload Master" function
 
-### 2. Functions of Literature Curation Pipeline
+### 2. Functions of knowledge extraction and curation system
 
 2-1. First of all, create your project in "1.create projects".
 
