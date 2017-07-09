@@ -10,7 +10,7 @@ Login admin site as super user and create user.
 
 1-2. Login knowledge extraction and curation system through login form. 
 
-![login](https://github.com/samizuno/lcp/wiki/image/login.png "login")
+![login](https://github.com/samizuno/lcp/wiki/image/login_r1.png "login")
 
 After authification, screen transition to index will be occurred. 
 
