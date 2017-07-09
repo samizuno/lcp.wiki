@@ -1,4 +1,4 @@
-# Literature Curation Pipeline
+# Knowledge extraction and curation system
 
 ## Usage
 ### 1. Initiation
