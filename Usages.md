@@ -14,7 +14,7 @@ Login admin site as super user and create user.
 
 After authification, screen transition to index will be occurred. 
 
-![index](https://github.com/samizuno/lcp/wiki/image/index.png "index")
+![index](https://github.com/samizuno/lcp/wiki/image/index_r1.png "index")
 
 1-3. Upload environmental factor dictionary to your database via "1. Upload environmental factor dictionary" function as followings. 
 
@@ -26,11 +26,11 @@ After authification, screen transition to index will be occurred.
 
 2-1. First of all, create your project in "1.create projects".
 
-![createp](https://github.com/samizuno/lcp/wiki/image/create_p.png "create project")
+![createp](https://github.com/samizuno/lcp/wiki/image/create_p_r1.png "create project")
 
 2-2. Upload pdf formatted full-text literatures via "2.upload PDF files". 
 
-![upload](https://github.com/samizuno/lcp/wiki/image/upload.png "upload PDFs")
+![upload](https://github.com/samizuno/lcp/wiki/image/upload_r1.png "upload PDFs")
 
 2-3. We can reserve job to extract full-text from PDFs in the "3.preprocess" function. The reserved job will be performed in sequential order by "preprocess.py". The extracted full-text will be stored in your database as splited by each sections. 
 
@@ -41,7 +41,7 @@ After authification, screen transition to index will be occurred.
 
 2-6. The manual curation of extracted entities by NLP pipeline and their relations will be performed in the "6.curation" interface. 
 
-![curation](https://github.com/samizuno/lcp/wiki/image/curation.png "curation")
+![curation](https://github.com/samizuno/lcp/wiki/image/curation_r1.png "curation")
 
 The entities recognized by NLP pipelines are shown as tagged in row-texts by colors in the upper side of interface. As this picture, gene and protein names are colored in red, genetic variations are in green, biological events are in yellowish green, environmental factors are in pink, phenotypes are in purple and entities tagged as multi-species are colored in yellow. 
 
@@ -49,7 +49,7 @@ We can choose the target of curation in this page.
 
 In the "Curation of tagged genetic factors", we can perform curation of entities without environmental factors. Curation of environmental factors will be performed in "Curation of tagged environmental factors". In the "Cutation of the relations between curated factors", relations of two entities will be curated. 
 
-![curation1](https://github.com/samizuno/lcp/wiki/image/curation1.png "curation1")
+![curation1](https://github.com/samizuno/lcp/wiki/image/curation1_r1.png "curation1")
 
 In the "Curation of tagged genetic factors" and "Curation of tagged environmental factors" page, extracted entities and their species are listed in lower side of this page. Curators will be perform curation using row text colored by species of recognized entities as followings;　
 
@@ -58,9 +58,9 @@ Push "Remove" if the correspondence are incorrect. Fix the correspondence in "Ad
 
 > In the "Curation of tagged environmental factors", either "Conform" and "Remove" button is available to a term. 
 
-![add_entity](https://github.com/samizuno/lcp/wiki/image/add_entity.png "add_entity")
+![add_entity](https://github.com/samizuno/lcp/wiki/image/add_entity_r1.png "add_entity")
 
-![relation](https://github.com/samizuno/lcp/wiki/image/relation.png "relation")
+![relation](https://github.com/samizuno/lcp/wiki/image/relation_r1.png "relation")
 
 On the interface of "Curation of the relations between curated factors", candidates of relationships for all combinations of entities which is "Confirmed" in the function of "Curation of tagged genetic factors" or "Curation of tagged environmental factors" is shown.
 
@@ -74,7 +74,7 @@ The extracted relations are added in "Alredy extracted relationships" list. This
 
 2-7. In the "Curate added environmental factors" interface, we can reflect manually extracted environmental factors in "Curation of tagged environmental factors" to environmental factor dictionary. 
 
-![curate env 1](https://github.com/samizuno/lcp/wiki/image/curate_env_fact1.png "curate_env_fact1")
+![curate env 1](https://github.com/samizuno/lcp/wiki/image/curate_env_fact1_r1.png "curate_env_fact1")
 
 We can also delete the entities of environmental factor dictionary. 
-![curate env 2](https://github.com/samizuno/lcp/wiki/image/curate_env_fact2.png "curate_env_fact2")
+![curate env 2](https://github.com/samizuno/lcp/wiki/image/curate_env_fact2_r1.png "curate_env_fact2")
