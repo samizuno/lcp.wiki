@@ -1,4 +1,4 @@
-# Literature Curation Pipeline
+# Knowledge extraction and curation system
 
 Literature Curation Pipeline is a web-based interface to extract biological terms and these relations from biomedical literatures.
 
