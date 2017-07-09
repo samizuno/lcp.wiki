@@ -1,6 +1,6 @@
 # Knowledge extraction and curation system
 
-Literature Curation Pipeline is a web-based interface to extract biological terms and these relations from biomedical literatures.
+Knowledge extraction and curation system is a web-based interface to extract biological terms and these relations from biomedical literatures.
 
 ### 1. [Installation](Installation)
 
