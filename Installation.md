@@ -30,7 +30,7 @@
 
  * geniatagger(http://www.nactem.ac.uk/GENIA/tagger/)
 
-2. After installation of softwares, set core files of Literature Curation Pipeline (i.e., templates, view.py, admin.py, forms.py, urls.py, models.py, wsgi.py, preprocess.py, genetic_tagging_core.py and env_factor_normalizer.py) to your django folder.
+2. After installation of softwares, set core files of Knowledge extraction and curation system (i.e., templates, view.py, admin.py, forms.py, urls.py, models.py, wsgi.py, preprocess.py, genetic_tagging_core.py and env_factor_normalizer.py) to your django folder.
 
 3. Setup "setting.py" and "wsgi.py" to fit your computational environment. 
 
